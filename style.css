@@ -1,0 +1,309 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f8f3ee;
+  color:#5c3d2e;
+}
+
+/* HEADER */
+header{
+  width:100%;
+  background:#5c3d2e;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.logo h1{
+  color:white;
+  font-size:30px;
+}
+
+nav{
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#d7b899;
+}
+
+/* SECTION */
+section{
+  padding:90px 8%;
+  min-height:100vh;
+}
+
+/* HOME */
+.home{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.home-text{
+  flex:1;
+}
+
+.home-text h2{
+  font-size:60px;
+  line-height:1.2;
+  margin-bottom:20px;
+  color:#5c3d2e;
+}
+
+.home-text p{
+  font-size:18px;
+  line-height:1.8;
+  margin-bottom:30px;
+  color:#7b5e57;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  background:#8b5e3c;
+  color:white;
+  text-decoration:none;
+  border-radius:50px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#6d4c41;
+}
+
+.home-image img{
+  width:450px;
+  max-width:100%;
+  border-radius:25px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.title h2{
+  font-size:45px;
+  color:#5c3d2e;
+}
+
+/* ABOUT */
+.about{
+  display:flex;
+  align-items:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.about-image img{
+  width:450px;
+  max-width:100%;
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.about-text{
+  flex:1;
+}
+
+.about-text p{
+  font-size:18px;
+  line-height:1.9;
+  color:#7b5e57;
+}
+
+/* PRODUK */
+.product-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.product-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+}
+
+.product-card img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.content{
+  padding:25px;
+  text-align:center;
+}
+
+.content h3{
+  font-size:24px;
+  margin-bottom:10px;
+  color:#5c3d2e;
+}
+
+.content p{
+  color:#666;
+  line-height:1.7;
+}
+
+.content h4{
+  margin-top:15px;
+  color:#8b5e3c;
+  font-size:22px;
+}
+
+/* KONTAK */
+.contact{
+  display:flex;
+  justify-content:center;
+}
+
+form{
+  width:100%;
+  max-width:600px;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea{
+  width:100%;
+  padding:15px;
+  margin-bottom:20px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  outline:none;
+}
+
+form button{
+  width:100%;
+  padding:15px;
+  background:#8b5e3c;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+form button:hover{
+  background:#6d4c41;
+}
+
+/* FOOTER */
+footer{
+  background:#5c3d2e;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+
+  .home,
+  .about{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .home-text h2{
+    font-size:45px;
+  }
+}
+
+@media(max-width:768px){
+
+  header{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  nav{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .home-text h2{
+    font-size:35px;
+  }
+
+  .title h2{
+    font-size:35px;
+  }
+
+  section{
+    padding:70px 5%;
+  }
+}
+
+@media(max-width:480px){
+
+  .home-text h2{
+    font-size:28px;
+  }
+
+  .home-text p,
+  .about-text p{
+    font-size:16px;
+  }
+
+  nav a{
+    font-size:14px;
+  }
+}
+/* CONTACT INFO */
+.contact-info{
+  margin-top:50px;
+  text-align:center;
+}
+
+.contact-info h3{
+  font-size:32px;
+  margin-bottom:20px;
+  color:#5c3d2e;
+}
+
+.contact-info p{
+  font-size:18px;
+  margin:15px 0;
+  color:#666;
+}
+
+.contact-info i{
+  color:#8b5e3c;
+  margin-right:10px;
+  font-size:20px;
+}
